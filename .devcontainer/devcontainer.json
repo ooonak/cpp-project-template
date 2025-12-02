@@ -12,13 +12,16 @@
 		"ghcr.io/devcontainers/features/github-cli:1": {}
 	},
 
+	"mounts": [
+		"source=${localEnv:HOME}/.conan2,target=/home/vscode/.conan2,type=bind"
+	],
+
 	"customizations": {
 		"vscode": {
 			"extensions": [
 				"ms-vscode.cpptools",
 				"ms-vscode.cpptools-extension-pack",
 				"ms-vscode.cmake-tools",
-				"twxs.cmake",
 				"ms-vscode.makefile-tools",
 				"vadimcn.vscode-lldb",
 				"ms-vscode-remote.remote-containers",
