@@ -1,0 +1,44 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/ubuntu
+// Ubuntu 24.04 LTS (Noble) - Latest stable Ubuntu LTS release
+{
+	"name": "Modern C++ Development",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+
+	"features": {
+		"ghcr.io/devcontainers/features/git:1": {},
+		"ghcr.io/devcontainers/features/github-cli:1": {}
+	},
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools",
+				"ms-vscode.cpptools-extension-pack",
+				"ms-vscode.cmake-tools",
+				"twxs.cmake",
+				"ms-vscode.makefile-tools",
+				"vadimcn.vscode-lldb",
+				"ms-vscode-remote.remote-containers",
+				"eamodio.gitlens",
+				"ms-vscode.live-server",
+				"tomoki1207.pdf",
+				"charliermarsh.ruff",
+				"streetsidesoftware.code-spell-checker"
+			],
+			"settings": {
+				"C_Cpp.default.compilerPath": "/usr/bin/clang++",
+				"C_Cpp.default.cStandard": "c17",
+				"C_Cpp.default.cppStandard": "c++23",
+				"C_Cpp.default.intelliSenseEngine": "Tag Parser",
+				"C_Cpp.formatting": "clangFormat",
+				"C_Cpp.codeAnalysis.enabled": true,
+				"C_Cpp.codeAnalysis.runAutomatically": true,
+				"cmake.configureOnOpen": true,
+				"cmake.generator": "Ninja"
+			}
+		}
+	}
+}
